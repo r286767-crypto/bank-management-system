@@ -91,7 +91,7 @@ Database - PostgreSQL is used as the database for this project.
 
 Database credentials are configured using environment variables and are not stored directly in the source code.
 
-#How to Run
+# How to Run
 -Clone this repository.
 -Create the required PostgreSQL database.
 -Configure the database environment variables.
@@ -103,7 +103,7 @@ Database credentials are configured using environment variables and are not stor
 
 The REST APIs have been tested using Postman, including account management and banking operations such as deposit, withdrawal, and transfer.
 
-#Future Enhancements
+# Future Enhancements
 -JSP-based frontend
 -User login and authentication
 -Authorization
@@ -112,7 +112,7 @@ The REST APIs have been tested using Postman, including account management and b
 -Additional validations
 -Enhanced exception handling
 
-##Author
+## Author
 
 Rakshitha G K
 
