@@ -60,7 +60,9 @@ The project follows a layered architecture using Controller, Service, Repository
 
 ## Project Structure
 
-```src/main/java
+```
+
+src/main/java
 └── jsp.springboot.project
     ├── controller
     ├── dto
@@ -69,8 +71,9 @@ The project follows a layered architecture using Controller, Service, Repository
     ├── exception
     ├── repository
     └── service
-```
-    
+  ```
+    ```text
+  
 Controller - Handles HTTP requests and exposes REST APIs.
 
 Service - Contains the business logic of the application.
@@ -90,30 +93,28 @@ Database - PostgreSQL is used as the database for this project.
 Database credentials are configured using environment variables and are not stored directly in the source code.
 
 #How to Run
-- Clone this repository.
-- Create the required PostgreSQL database.
-- Configure the database environment variables.
-- Import the project into Eclipse.
-- Update Maven dependencies.
-- Run the Spring Boot application.
-- Use Postman to test the REST APIs.
-- API Testing
+-Clone this repository.
+-Create the required PostgreSQL database.
+-Configure the database environment variables.
+-Import the project into Eclipse.
+-Update Maven dependencies.
+-Run the Spring Boot application.
+-Use Postman to test the REST APIs.
+-API Testing
 
 The REST APIs have been tested using Postman, including account management and banking operations such as deposit, withdrawal, and transfer.
 
 #Future Enhancements
-- JSP-based frontend
-- User login and authentication
-- Authorization
-- Transaction history
-- Improved user interface
-- Additional validations
-- Enhanced exception handling
+-JSP-based frontend
+-User login and authentication
+-Authorization
+-Transaction history
+-Improved user interface
+-Additional validations
+-Enhanced exception handling
 
 ##Author
 
-Rakshitha
+Rakshitha G K
 
 GitHub: r286767-crypto
-
-    
