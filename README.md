@@ -72,7 +72,6 @@ src/main/java
     ├── repository
     └── service
   ```
-    ```text
   
 Controller - Handles HTTP requests and exposes REST APIs.
 
